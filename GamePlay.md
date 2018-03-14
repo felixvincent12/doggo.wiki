@@ -5,6 +5,3 @@
 * user can use ← ↓ → ↑ to control the movement of blocks
 * click shift is store the block
 ![tetris](https://d.ibtimes.co.uk/en/full/1402026/tetris.jpg?w=736)
-
-
-![](wiki/Gameflow.jpg)
