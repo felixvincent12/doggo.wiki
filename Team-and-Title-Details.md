@@ -1,7 +1,7 @@
-**# Welcome to the our pass task project "doggo"!**
+# **Welcome to the our pass task project "Tetris"!**
 ## **Our Team members are:**
-Felix Vincent
-Lei Sing Hong
-Desmond Wong Yeh Jong
-Ignatius Ting Moi Ing
-Jasmeen Bong
+_Felix Vincent - _
+_Lei Sing Hong - _
+_Desmond Wong Yeh Jong - _
+_Ignatius Ting Moi Ing - _
+_Jasmeen Bong_
