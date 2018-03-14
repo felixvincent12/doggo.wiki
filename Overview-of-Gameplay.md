@@ -1,2 +1,2 @@
-![game overview icon](https://tetris.com/play-tetris-content/resources/images/controls_and_scoring.png)
-This is a Tetris game, it is a puzzle video game. It will drop down different shape of block and stack on the block, and it will clear the block if the line is filled by the block. The purpose of this game is clear the line and get the score, it will game over if the block has reach the top, thus player need always clear the line to make sure the block wont hit the top line.
+
+This is a Tetris game, it is a puzzle video game. It will drop down different shape of block and stack on the block, and it will clear the block if the line is filled by the block. The purpose of this game is clear the line and get the score, it will game over if the block has reach the top, thus player need always clear the line to make sure the block wont hit the top li![](https://tetris.com/play-tetris-content/resources/images/controls_and_scoring.png)ne.
