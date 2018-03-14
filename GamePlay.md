@@ -3,7 +3,7 @@
 * "beep" sound is mean game over.
 * image of "game over" mean end of the game.
 * user can use ← ↓ → ↑ to control the movement of blocks
-* click shift is store the block
+* click shift is store the block, only save one time only
 * 
 ![tetris](https://d.ibtimes.co.uk/en/full/1402026/tetris.jpg?w=736)
 
