@@ -6,3 +6,5 @@
 * click shift is store the block
 * 
 ![tetris](https://d.ibtimes.co.uk/en/full/1402026/tetris.jpg?w=736)
+
+![dsa](wiki/image/tetrisbag.jpg)
