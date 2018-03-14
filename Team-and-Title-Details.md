@@ -1,7 +1,7 @@
 # **Welcome to the our pass task project "Tetris"!**
 ## **Our Team members are:**
-_Felix Vincent_, 
-_Lei Sing Hong_, 
-_Desmond Wong Yeh Jong_, 
-_Ignatius Ting Moi Ing_, 
-_Jasmeen Bong_
+1. _Felix Vincent_, 
+1. _Lei Sing Hong_, 
+1. _Desmond Wong Yeh Jong_, 
+1. _Ignatius Ting Moi Ing_, 
+1. _Jasmeen Bong_
