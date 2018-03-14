@@ -1,5 +1,7 @@
 ![](image/Gameflow.jpg)
 
+Figure 1: Game flow
+
 1) When the user go to the web page, the game will be automatically started.
 2) Main page will be shown to the user and the game is began.
 3) User can press ↑, ↓, →, ← to move the tetrominoes to fit the hole to clear the line
