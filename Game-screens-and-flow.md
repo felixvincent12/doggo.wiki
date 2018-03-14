@@ -1,4 +1,4 @@
-![](wiki/image/Gameflow.jpg)
+![](wiki/Gameflow.jpg)
 
 This is the page for game screens and flow.
 
