@@ -5,5 +5,3 @@
 1. _Desmond Wong Yeh Jong_
 1. _Ignatius Ting Moi Ing_
 1. _Jasmeen Bong_
-
-![](wiki/Gameflow.jpg)
