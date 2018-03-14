@@ -1,1 +1,1 @@
-![](wiki/Gameflow.jpg)Welcome to the doggo wiki!
+Welcome to the doggo wiki!
