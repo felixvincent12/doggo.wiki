@@ -3,4 +3,4 @@
 Welcome to the doggo wiki!
 
 
-![dsa](wiki/tetrisbag.jpg)
+![dsa](wiki/image/tetrisbag.jpg)
