@@ -1,4 +1,4 @@
-This page is discuss about how to play this game. 
+![pic](wiki/image/tetris.jpg)This page is discuss about how to play this game. 
 **The rules of this game is **
 * "beep" sound is mean game over.
 * image of "game over" mean end of the game.
