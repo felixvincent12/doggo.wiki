@@ -1,4 +1,4 @@
-![bag](image/tetrisbag.jpg)This page is discuss about how to play this game. 
+This page is discuss about how to play this game. 
 **The rules of this game is **
 * Press ←  or→ keys to move the block left or right.
 * Press ↑ key to rotate the block 90 degrees clockwise.
