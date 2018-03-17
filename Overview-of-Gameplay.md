@@ -12,6 +12,6 @@ We already find a basic function tetris game, our project task is need to add so
 * **"Game Over" feature**- we need to let this game can stop when the user hit the top line, and show his score, also let him choose quit the game or start a new round.
 * **Show next block**- need to add a function to show the user next block's shape.
 * **Game board background**- improve the game board ui, let user can easy to see the block is in which box of game board.
-* **Bomb and line **- when user score until a gaps, game system will add "bomb line" to it, user can clear the line when it hit the bomb in the line. 
+* **Bomb and line**- when user score until a gaps, game system will add "bomb line" to it, user can clear the line when it hit the bomb in the line. 
 ![](image/T.png)
 
