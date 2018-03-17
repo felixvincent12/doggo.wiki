@@ -14,7 +14,7 @@ This page is describe aboute the rules and mechanics of the game.
 * Press ↑ key to rotate the block 90 degrees clockwise.
 * Press ↓ key will let block fall much faster than usual.
 * Press "Space Bar" let the block direct fall straight down.
-* Press "Shift" to store the block or change the block
+* Press "Shift" to store the block or change the block.
 
 # Game Mechanics
 1. Rotation System: Where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick 
