@@ -1,5 +1,5 @@
 This page is discuss about how to play this game. 
-# **The rules of this game is **
+# Rules of Tetris
 * Reach certain amount of score, the speed drop the block will continue faster.
 * "beep" sound is mean game over.
 * Image of "game over" mean end of the game.
