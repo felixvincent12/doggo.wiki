@@ -6,6 +6,7 @@ There are five different type of block in the tetris
 * flipped version of L block
 * T block 
 * l block
+
 Besides, every type of the block have their own colour which is 
 * square block - yellow
 * Z block - red
