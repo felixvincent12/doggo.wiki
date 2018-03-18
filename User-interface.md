@@ -1,4 +1,3 @@
-![](image/tetris 1.jpg)
 
 There are five different type of block in the tetris
 * square block
