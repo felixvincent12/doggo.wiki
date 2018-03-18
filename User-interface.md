@@ -1,4 +1,4 @@
-
+![](image/tetrisblocks.jpg)
 There are five different type of block in the tetris
 * square block
 * Z block
