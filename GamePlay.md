@@ -1,5 +1,4 @@
-![tetris](https://d.ibtimes.co.uk/en/full/1402026/tetris.jpg?w=736)
-This page is describe aboute the rules and mechanics of the game.
+This page describes the rules and mechanics of the game.
 # Rules of Tetris
 * Reach certain amount of score, the speed drop the block will continue faster.
 * "Beep" sound is mean game over.
