@@ -1,4 +1,4 @@
-This page describes the rules and mechanics of the game.
+This page describes the rules and Mechanism of the game.
 # Rules of Tetris
 * Reach certain amount of score, the speed drop the block will continue faster.
 * "Beep" sound is mean game over.
@@ -15,10 +15,10 @@ This page describes the rules and mechanics of the game.
 * Press "Space Bar" let the block direct fall straight down.
 * Press "Shift" to store the block or change the block.
 
-# Game Mechanics
-1. Rotation System: Where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick 
+# Game Mechanism
+1. Rotation System: The system where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick 
 2. Randomizer: The order/sequence in which the tetromino types spawn.
-3. Scoring Systems: The points you get for line clears.
+3. Scoring Systems: The points you get for line clears, etc.
 4. Mobility: The player’s ability to manipulate the tetrominoes, including rotating, dropping, etc.
 
 
