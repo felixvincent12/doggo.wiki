@@ -17,9 +17,9 @@ This page describes the rules and mechanics of the game.
 
 # Game Mechanics
 1. Rotation System: Where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick 
-2. Randomizers: The order/sequence in which the tetromino types spawn.
-3. Scoring SYstems:The points you get for line clears, including back-to-back lines, combos, T-spins, etc.
-4. Mobility"; The player’s ability to manipulate the tetrominoes, including rotating, dropping, etc.
+2. Randomizer: The order/sequence in which the tetromino types spawn.
+3. Scoring Systems: The points you get for line clears.
+4. Mobility: The player’s ability to manipulate the tetrominoes, including rotating, dropping, etc.
 
 
 
