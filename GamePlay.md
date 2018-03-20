@@ -9,17 +9,15 @@ This page describes the rules and Mechanism of the game.
 
 # Legal Movement
 * Press ←  or→ keys to move the block left or right.
-* Press ↑ key to rotate the block 90 degrees clockwise.
+* Press ↑ key to rotate the block 90 degrees clockwise each time.
 * Press ↓ key will let block fall much faster than usual.
 * Press "Space Bar" key let the block direct fall straight down.
-* Press "Shift" key to store the block or change the block, only can change the block one time only..
+* Press "Shift" key to store the block or change the block, only can change the block one time only.
 
 # Game Mechanism
-1. Mobility: The player’s ability to manipulate the tetrominoes, including rotating, dropping etc.
-2. Scoring Systems: The points you get for line clears, etc.
-3. Randomizer: The order/sequence in which the tetromino types spawn.
-4. Rotation System: The system where the tetrominoes spawn, in what position they spawn, how they rotate, and their wall kick. 
-
-
+1. Mobility: The player’s capacity to control the tetrominoes, including rotating, dropping etc.
+2. Scoring Systems: The score you get when the line clears.
+3. Randomizer: The sequence in which the tetromino types spawn.
+4. Rotation System: The system where the tetrominoes spawn, in what position they bring forth, by what method will they turn.
 
 
